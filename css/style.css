@@ -1,0 +1,107 @@
+@font-face {
+    font-family: 'Momo';
+    src: url(../fonts/MomoTrustDisplay-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'CaraqueVFTrial-RegularMelted';
+    src: url(../fonts/CaraqueVF_Trial_WghtMelt.ttf) format('truetype');
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100vh;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    font-family: 'Momo';
+}
+
+.type-grid {
+    display: grid;
+    grid-template-columns: 75px 1fr 75px;
+    grid-template-rows: 1fr 1fr 1fr;
+    height: 70vh;
+    font-size: 5vw;
+    text-transform: uppercase;
+    transform: rotate(-15deg);
+}
+
+.every {
+    grid-column: 2;
+    text-align: right;
+}
+
+.thing {
+    grid-row: span 2;
+    text-orientation: upright;
+    writing-mode: vertical-lr;
+    
+}
+
+.is {
+    grid-column: 2;
+    text-align: center;
+    transform: rotate(45deg);
+    font-size: 10vw;
+}
+
+.typo {
+    grid-row: 2 / span 2;
+    text-orientation: upright;
+    writing-mode: vertical-rl;
+    align-self: flex-end;
+}
+
+.graphy {
+    align-self: flex-end;
+}
+
+/* SVG css */
+.cls-1 {
+    fill: url(#linear-gradient);
+  }
+
+  .cls-2 {
+    opacity: 0.8;
+    fill: url(#linear-gradient-2);
+  }
+
+  .cls-3 {
+    font-size: 100px;
+    fill: #538dd3;
+    font-family: CaraqueVFTrial-RegularMelted, CaraqueVFTrial RegularMelted;
+  }
+
+  .cls-4 {
+    fill: url(#linear-gradient-3);
+  }
+
+  .cls-5 {
+    font-size: 91px;
+    fill: #62d9f4;
+    font-family: CaraqueTrial-RegularMelted, CaraqueTrial RegularMelted;
+  }
+
+  .cls-6 {
+    fill: url(#linear-gradient-4);
+  }
+
+  #back {
+    transform: translate(-60%, 100px);
+    transition: 1s;
+  }
+
+  #back:hover {
+    transform: translate(-55%, 30px);
+  }
